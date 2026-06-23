@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|c:\\users\\tovi8\\desktop\\tovi - programming\\.net\\final project\\habittrackerapi\\habittrackerapi\\controllers\\journalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|solutionrelative:habittrackerapi\\controllers\\journalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|c:\\users\\tovi8\\desktop\\tovi - programming\\.net\\final project\\habittrackerapi\\habittrackerapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|solutionrelative:habittrackerapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|c:\\users\\tovi8\\desktop\\tovi - programming\\.net\\final project\\habittrackerapi\\habittrackerapi\\controllers\\habitscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|solutionrelative:habittrackerapi\\controllers\\habitscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|c:\\users\\tovi8\\desktop\\tovi - programming\\.net\\final project\\habittrackerapi\\habittrackerapi\\models\\journalentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|solutionrelative:habittrackerapi\\models\\journalentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|c:\\users\\tovi8\\desktop\\tovi - programming\\.net\\final project\\habittrackerapi\\habittrackerapi\\data\\habittrackercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|solutionrelative:habittrackerapi\\data\\habittrackercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|c:\\users\\tovi8\\desktop\\tovi - programming\\.net\\final project\\habittrackerapi\\habittrackerapi\\models\\journal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|solutionrelative:habittrackerapi\\models\\journal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|c:\\users\\tovi8\\desktop\\tovi - programming\\.net\\final project\\habittrackerapi\\habittrackerapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|solutionrelative:habittrackerapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|c:\\users\\tovi8\\desktop\\tovi - programming\\.net\\final project\\habittrackerapi\\habittrackerapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|solutionrelative:habittrackerapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|c:\\users\\tovi8\\desktop\\tovi - programming\\.net\\final project\\habittrackerapi\\habittrackerapi\\models\\habit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|solutionrelative:habittrackerapi\\models\\habit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|c:\\users\\tovi8\\desktop\\tovi - programming\\.net\\final project\\habittrackerapi\\habittrackerapi\\habittrackerapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B8C1FC35-8041-4AB1-B33A-DB01C3F4EF26}|HabitTrackerAPI\\HabitTrackerAPI.csproj|solutionrelative:habittrackerapi\\habittrackerapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JournalController.cs",
+              "DocumentMoniker": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\Controllers\\JournalController.cs",
+              "RelativeDocumentMoniker": "HabitTrackerAPI\\Controllers\\JournalController.cs",
+              "ToolTip": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\Controllers\\JournalController.cs",
+              "RelativeToolTip": "HabitTrackerAPI\\Controllers\\JournalController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAowDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:03:59.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JournalEntry.cs",
+              "DocumentMoniker": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\Models\\JournalEntry.cs",
+              "RelativeDocumentMoniker": "HabitTrackerAPI\\Models\\JournalEntry.cs",
+              "ToolTip": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\Models\\JournalEntry.cs",
+              "RelativeToolTip": "HabitTrackerAPI\\Models\\JournalEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T12:50:59.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HabitsController.cs",
+              "DocumentMoniker": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\Controllers\\HabitsController.cs",
+              "RelativeDocumentMoniker": "HabitTrackerAPI\\Controllers\\HabitsController.cs",
+              "ToolTip": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\Controllers\\HabitsController.cs",
+              "RelativeToolTip": "HabitTrackerAPI\\Controllers\\HabitsController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAswFUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T09:28:00.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "HabitTrackerAPI\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "HabitTrackerAPI\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:49:45.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\Program.cs",
+              "RelativeDocumentMoniker": "HabitTrackerAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\Program.cs",
+              "RelativeToolTip": "HabitTrackerAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T17:54:05.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HabitTrackerContext.cs",
+              "DocumentMoniker": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\Data\\HabitTrackerContext.cs",
+              "RelativeDocumentMoniker": "HabitTrackerAPI\\Data\\HabitTrackerContext.cs",
+              "ToolTip": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\Data\\HabitTrackerContext.cs",
+              "RelativeToolTip": "HabitTrackerAPI\\Data\\HabitTrackerContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T16:06:04.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Journal.cs",
+              "DocumentMoniker": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\Models\\Journal.cs",
+              "RelativeDocumentMoniker": "HabitTrackerAPI\\Models\\Journal.cs",
+              "ToolTip": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\Models\\Journal.cs",
+              "RelativeToolTip": "HabitTrackerAPI\\Models\\Journal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T15:59:41.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "HabitTrackerAPI\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\Models\\User.cs",
+              "RelativeToolTip": "HabitTrackerAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T11:47:45.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Habit.cs",
+              "DocumentMoniker": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\Models\\Habit.cs",
+              "RelativeDocumentMoniker": "HabitTrackerAPI\\Models\\Habit.cs",
+              "ToolTip": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\Models\\Habit.cs",
+              "RelativeToolTip": "HabitTrackerAPI\\Models\\Habit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T12:18:20.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HabitTrackerAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\HabitTrackerAPI.csproj",
+              "RelativeDocumentMoniker": "HabitTrackerAPI\\HabitTrackerAPI.csproj",
+              "ToolTip": "C:\\Users\\tovi8\\Desktop\\Tovi - Programming\\.NET\\Final Project\\HabitTrackerAPI\\HabitTrackerAPI\\HabitTrackerAPI.csproj",
+              "RelativeToolTip": "HabitTrackerAPI\\HabitTrackerAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-26T11:43:04.585Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
